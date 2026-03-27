@@ -5,11 +5,6 @@
 
 ---
 
-## Inicio
-- [Resumen del proyecto](./Home)
-- [Enunciado general](./Enunciado)
-
----
 ## Iteraciones
 - [Inception](./Inception)
 - [Sprint 1](./Sprint-1)
