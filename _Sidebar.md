@@ -22,6 +22,3 @@
 <ul>
   <li><a href="./Backlog">Backlog</a></li>
 </ul>
-Es una conversión fiel del Markdown original, sin estilos extra para que la wiki aplique los suyos propios. ¡Perdón por el malentendido anterior! 😄
-
-
