@@ -1,4 +1,4 @@
-Bienvenidos a la wiki del equipo XX para la materia de ingeniería de software para aplicaciones móviles. A continuación podrán encontrar información general del equipo:
+Bienvenidos a la wiki del equipo 3 para la materia de ingeniería de software para aplicaciones móviles. A continuación podrán encontrar información general del equipo:
 
 - Franja de trabajo sincronico: Lunes 6 PM a 7 PM, Viernes 5 PM a 6 PM
 
