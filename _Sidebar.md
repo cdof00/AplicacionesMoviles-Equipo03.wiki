@@ -1,7 +1,7 @@
 <h1>Vinilos</h1>
 <blockquote>
   <p>Proyecto académico - Curso <strong>ingeniería de software para aplicaciones móviles</strong><br>
-  Grupo XX</p>
+  Grupo 3</p>
 </blockquote>
 
 <hr>
