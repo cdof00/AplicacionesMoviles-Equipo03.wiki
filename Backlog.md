@@ -1,10 +1,69 @@
-| Código | Nombre | Descripción | Puntos HU | Responsable |
-|--------|--------|-------------|-----------|-------------|
-| [HU01](HU01) | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | 3 | Carlos |
-| [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él. | 3 | Steven |
-| [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan. | 3 | Camilo |
-| [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él. | 5 | Joseph |
-| [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | 3 | Carlos |
-| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | 5 | Camilo |
-| [HU07](HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | 5 | Joseph |
-| [HU08](HU08) | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo. | 3 | Steven |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Código</th>
+      <th align="center">Nombre</th>
+      <th>Descripción</th>
+      <th align="center">Puntos HU</th>
+      <th>Responsable</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><a href="HU01">HU01</a></td>
+      <td align="center">Consultar catálogo de álbumes</td>
+      <td>Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan</td>
+      <td align="center">3</td>
+      <td align="center">Carlos</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU02">HU02</a></td>
+      <td align="center">Consultar la información detallada de un álbum</td>
+      <td>Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él.</td>
+      <td align="center">3</td>
+      <td align="center">Steven</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU03">HU03</a></td>
+      <td align="center">Consultar el listado de artistas</td>
+      <td>Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan.</td>
+      <td align="center">3</td>
+      <td align="center">Camilo</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU04">HU04</a></td>
+      <td align="center">Consultar la información detallada de un artista</td>
+      <td>Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él.</td>
+      <td align="center">5</td>
+      <td align="center">Joseph</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU05">HU05</a></td>
+      <td align="center">Consultar listado de coleccionistas</td>
+      <td>Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese.</td>
+      <td align="center">3</td>
+      <td align="center">Carlos</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU06">HU06</a></td>
+      <td align="center">Consultar la información detallada de coleccionista</td>
+      <td>Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales.</td>
+      <td align="center">5</td>
+      <td align="center">Camilo</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU07">HU07</a></td>
+      <td align="center">Crear un álbum</td>
+      <td>Como coleccionista quiero agregar un álbum al listado.</td>
+      <td align="center">5</td>
+      <td align="center">Joseph</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="HU08">HU08</a></td>
+      <td align="center">Asociar tracks con un álbum</td>
+      <td>Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo.</td>
+      <td align="center">3</td>
+      <td align="center">Steven</td>
+    </tr>
+  </tbody>
+</table>
