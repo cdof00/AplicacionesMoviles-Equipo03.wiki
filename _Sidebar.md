@@ -8,18 +8,15 @@
 
 <h2>Iteraciones</h2>
 <ul>
- <li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%201/Video%20Semana%201.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i64pVQ">Reunión #1</a></li>
+<li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%201/Video%20Semana%201.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i64pVQ">Reunión #1</a></li>
 </ul>
 <ul>
-  <li><a href="./Inception">Inception</a>
-   <ul><li>Sesión Grabada: <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/cd_ortiz_uniandes_edu_co/IQD0I23O6q_ETKYQ6BRt9rwXAdbuHZfq9XZLCuhIRftr8ys">Inception</a></li>
+<li><a href="./Inception">Inception</a>
+<ul><li>Sesión Grabada: <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/cd_ortiz_uniandes_edu_co/IQD0I23O6q_ETKYQ6BRt9rwXAdbuHZfq9XZLCuhIRftr8ys">Inception</a></li>
 <li><a href="./Backlog">Backlog</a></li>
 </ul>
-
-  </li>
+</li>
   <li><a href="./Sprint-1">Sprint 1</a></li>
   <li><a href="./Sprint-2">Sprint 2</a></li>
   <li><a href="./Sprint-3">Sprint 3</a></li>
 </ul>
-
-<hr>
