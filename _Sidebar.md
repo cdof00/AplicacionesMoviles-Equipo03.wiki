@@ -15,6 +15,7 @@
 <ul><li>Sesión Grabada: <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/cd_ortiz_uniandes_edu_co/IQD0I23O6q_ETKYQ6BRt9rwXAdbuHZfq9XZLCuhIRftr8ys">Inception</a></li>
 <li>Backlog HUs: <a href="./Backlog">Backlog</a></li>
 <li>Prototipo App: <a href="https://www.figma.com/proto/lQ5tofT6vU8QCDuvRxL65w/Entrega-1-Wireframe-Moviles?node-id=26-536&t=OHFCKFqT2MZOj01f-1&scaling=scale-down&content-scaling=fixed&page-id=24%3A5">Protoripo</a></li>
+<li>Retrospectiva Inception: <a href="https://miro.com/app/board/uXjVGjdmJO8=/?share_link_id=361918183033">Retrospectiva</a></li>
 </ul>
 </li>
   <li><a href="./Sprint-1">Sprint 1</a></li>
