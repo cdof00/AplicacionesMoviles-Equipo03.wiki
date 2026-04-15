@@ -11,7 +11,7 @@
 <li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%201/Video%20Semana%201.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=i64pVQ">Reunión #1</a></li>
 <li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%202/Video%20Semana%202.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=RZY1FS">Reunión #2</a></li>
 <li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%203/Video%20Semana%203.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kovJAX">Reunión #3</a></li>
-<li><a href="./Inception">Inception</a>
+<li>Inception</li>
 <ul><li>Sesión Grabada: <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/cd_ortiz_uniandes_edu_co/IQD0I23O6q_ETKYQ6BRt9rwXAdbuHZfq9XZLCuhIRftr8ys">Inception</a></li>
 <li>Backlog HUs: <a href="./Backlog">Backlog</a></li>
 <li>Prototipo App: <a href="https://www.figma.com/proto/lQ5tofT6vU8QCDuvRxL65w/Entrega-1-Wireframe-Moviles?node-id=26-536&t=OHFCKFqT2MZOj01f-1&scaling=scale-down&content-scaling=fixed&page-id=24%3A5">Protoripo</a></li>
