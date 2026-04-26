@@ -27,6 +27,7 @@
   <ul>
   <li><a href="./InventarioPruebas">Inventario de pruebas</a></li>
   <li><a href="./ResultadoPruebas">Resultado de pruebas</a></li>
+  <li><a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B868BE9D8-12CC-4C0F-B730-35FEA9813F41%7D&file=Estrategia%20de%20pruebas%20grupo%203.docx&action=default&mobileredirect=true">Estrategia de pruebas</a></li>
   </ul>
   <li><a href="./Sprint-2">Sprint 2</a></li>
   <li><a href="./Sprint-3">Sprint 3</a></li>
