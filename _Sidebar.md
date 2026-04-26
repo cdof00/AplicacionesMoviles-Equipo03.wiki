@@ -22,7 +22,11 @@
 <li>Retrospectiva Inception: <a href="https://miro.com/app/board/uXjVGjdmJO8=/?share_link_id=361918183033">Retrospectiva</a></li>
 </ul>
 </li>
-  <li><a href="./Sprint-1">Sprint 1</a></li>
+  <li>Sprint 1</li>
+  <ul>
+  <li><a href="./InventarioPruebas">Inventario de pruebas</a></li>
+  <li><a href="./ResultadoPruebas">Resultado de pruebas</a></li>
+  </ul>
   <li><a href="./Sprint-2">Sprint 2</a></li>
   <li><a href="./Sprint-3">Sprint 3</a></li>
 </ul>
