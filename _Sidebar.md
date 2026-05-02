@@ -31,6 +31,6 @@
   <li><a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%204/Documento-de-Arquitectura-Grupo3.docx?d=wde641a59ed984a7bade9acf6baaef3a5&csf=1&web=1&e=wByfJx">Documento de arquitectura</a></li>
   </ul>
   <li><a href="./Sprint-2">Sprint 2</a></li>
-  <ul><li><a href="<li><a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%204/Documento-de-Arquitectura-Grupo3.docx?d=wde641a59ed984a7bade9acf6baaef3a5&csf=1&web=1&e=wByfJx">Documento de arquitectura</a></li>">Video Semana 1</a></li></ul>
+  <ul><li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%205/Video%20Primer%20Lunes%20Sprint%202.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Aw2QdY">Video Semana 1</a></li></ul>
   <li><a href="./Sprint-3">Sprint 3</a></li>
 </ul>
