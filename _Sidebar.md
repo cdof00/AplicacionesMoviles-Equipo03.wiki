@@ -31,5 +31,6 @@
   <li><a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%204/Documento-de-Arquitectura-Grupo3.docx?d=wde641a59ed984a7bade9acf6baaef3a5&csf=1&web=1&e=wByfJx">Documento de arquitectura</a></li>
   </ul>
   <li><a href="./Sprint-2">Sprint 2</a></li>
+  <ul><li><a href="<li><a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%204/Documento-de-Arquitectura-Grupo3.docx?d=wde641a59ed984a7bade9acf6baaef3a5&csf=1&web=1&e=wByfJx">Documento de arquitectura</a></li>">Video Semana 1</a></li></ul>
   <li><a href="./Sprint-3">Sprint 3</a></li>
 </ul>
