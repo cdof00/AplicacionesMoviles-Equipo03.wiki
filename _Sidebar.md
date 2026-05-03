@@ -16,13 +16,14 @@
 <li><a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%204/Reuni%C3%B3n%20semana%204.docx?d=wfd2f0c6f11f343cba89226948a8e7fda&csf=1&web=1&e=oIHtWA">Acta Reunión #4</a></li>
 <li><a href="https://uniandes-my.sharepoint.com/:v:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%205/Video%20Primer%20Lunes%20Sprint%202.mp4?csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eiDviL">Reunión #5</a></li>
 </ul>
-
+<br>
 <li><b>Inception</b></li>
 <ul><li>Sesión Grabada: <a href="https://uniandes-my.sharepoint.com/:v:/g/personal/cd_ortiz_uniandes_edu_co/IQD0I23O6q_ETKYQ6BRt9rwXAdbuHZfq9XZLCuhIRftr8ys">Inception</a></li>
 <li>Backlog HUs: <a href="./Backlog">Backlog</a></li>
 <li>Prototipo App: <a href="https://www.figma.com/proto/lQ5tofT6vU8QCDuvRxL65w/Entrega-1-Wireframe-Moviles?node-id=26-536&t=OHFCKFqT2MZOj01f-1&scaling=scale-down&content-scaling=fixed&page-id=24%3A5">Prototipo</a></li>
 <li>Retrospectiva Inception: <a href="https://miro.com/app/board/uXjVGjdmJO8=/?share_link_id=361918183033">Retrospectiva</a></li>
 </ul>
+<br>
 </li>
   <li>Sprint 1</li>
   <ul>
@@ -34,5 +35,5 @@
   </ul>
   <li>Sprint 2</li>
   <ul></ul>
-  <li><a href="./Sprint-3">Sprint 3</a></li>
+  <li>Sprint 3</li>
 </ul>
