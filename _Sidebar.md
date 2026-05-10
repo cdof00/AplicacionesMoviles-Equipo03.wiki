@@ -36,6 +36,8 @@
 <li>Retrospectiva Sprint 1: <a href="https://miro.com/app/board/uXjVHZvFtw0=/?share_link_id=487353200850">Retrospectiva Sprint 1</a></li>
   </ul>
   <li>Sprint 2</li>
-  <ul></ul>
+  <ul>
+    <li>Perfilamiento: <a href="./Perfilamiento">Perfilamiento</a></li>
+  </ul>
   <li>Sprint 3</li>
 </ul>
