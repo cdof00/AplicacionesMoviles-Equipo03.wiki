@@ -38,6 +38,7 @@
   <li>Sprint 2</li>
   <ul>
     <li>Perfilamiento: <a href="./Perfilamiento">Perfilamiento</a></li>
+    <li>Micro Oprimizaciones: <a href="./Optimizaciones">Micro Oprimizaciones</a></li>
   </ul>
   <li>Sprint 3</li>
 </ul>
