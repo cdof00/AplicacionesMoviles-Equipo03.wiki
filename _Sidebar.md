@@ -37,8 +37,9 @@
   </ul>
   <li>Sprint 2</li>
   <ul>
+    <li>Inventario de pruebas sprint 2: <a href="./PruebasSprint2">Inventario de pruebas sprint 2</a></li>
     <li>Perfilamiento: <a href="./Perfilamiento">Perfilamiento</a></li>
-    <li>Micro Oprimizaciones: <a href="./Optimizaciones">Micro Oprimizaciones</a></li>
+    <li>Micro Optimizaciones: <a href="./Optimizaciones">Micro Optimizaciones</a></li>
   </ul>
   <li>Sprint 3</li>
 </ul>
