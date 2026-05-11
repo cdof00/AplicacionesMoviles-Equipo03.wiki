@@ -38,7 +38,7 @@
   <li>Sprint 2</li>
   <ul>
     <li>Inventario de pruebas sprint 2: <a href="./Inventario-de-Pruebas-Sprint-2">Inventario de pruebas sprint 2</a></li>
-    <li>Resultado de pruebas sprint 2: <a href="./ResultadoPruebas-sprint-2">Resultado de pruebas sprint 2</a></li>
+    <li>Resultado de pruebas sprint 2: <a href="./Resultado-Pruebas-sprint-2">Resultado de pruebas sprint 2</a></li>
     <li>Perfilamiento: <a href="./Perfilamiento">Perfilamiento</a></li>
     <li>Micro Optimizaciones: <a href="./Optimizaciones">Micro Optimizaciones</a></li>
   </ul>
