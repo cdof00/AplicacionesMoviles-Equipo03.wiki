@@ -19,3 +19,6 @@ El uso de CPU fue extremadamente bajo durante las pruebas (alrededor de 1%), por
 
 6. Al abrir el primer coleccionista en el listado
 <img width="602" height="448" alt="image" src="https://github.com/user-attachments/assets/49a087cf-0720-4084-bc5b-8216166ffc64" />
+
+7. Al hacer tracking del tamaño de memoria, en el proceso se siguió el mismo orden de acciones que en los pasos anteriores
+<img width="1191" height="388" alt="image" src="https://github.com/user-attachments/assets/b227ac5a-5bc5-4d0a-a0f4-b46c661ea083" />
