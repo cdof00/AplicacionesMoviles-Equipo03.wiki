@@ -1,0 +1,4 @@
+- Carga lazy de imágenes con Coil (AsyncImage) para no saturar la red.
+- Uso de optString en el parseo del JSON para evitar excepciones cuando un campo no existe en la API.
+- Índice de gradiente con % 5 para ciclar colores sin romper el layout si hay más de 5 artistas.
+- toIntOrNull() para convertir el albumId de String a Int de forma segura sin lanzar excepciones.
