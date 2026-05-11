@@ -1,3 +1,3 @@
 <ul>
-    <li><a href="./OptHU05">HU05</a></li>
+    <li><a href="./Optimizaciones-HU05">HU05</a></li>
   </ul>
