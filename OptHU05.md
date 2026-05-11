@@ -1,0 +1,5 @@
+- Se implementó `LazyColumn` para el renderizado eficiente del listado de coleccionistas, evitando cargar todos los elementos simultáneamente en memoria.
+- Se optimizó el procesamiento de respuestas del backend reutilizando referencias a objetos JSON durante el parseo de datos.
+- Se utilizaron funciones de colecciones de Kotlin como `mapIndexed` en lugar de ciclos manuales para reducir complejidad y mejorar legibilidad.
+- Se implementó manejo reactivo de estado mediante `StateFlow` y `collectAsState`, evitando recomposiciones innecesarias de la interfaz.
+- Se reutilizaron componentes Compose reutilizables para disminuir duplicación y mejorar el desempeño de renderizado.
