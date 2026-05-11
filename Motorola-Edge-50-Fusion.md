@@ -10,7 +10,7 @@
 4. Selección del primer artista:
 <img width="851" height="457" alt="image" src="https://github.com/user-attachments/assets/e2ca180e-c6fa-4d21-a009-ab3b5220f579" />
 
-5. Abrir lostado de coleccionistas:
+5. Abrir listado de coleccionistas:
 <img width="1258" height="457" alt="image" src="https://github.com/user-attachments/assets/ba241abb-17f8-4c53-8b9b-760a33959d35" />
 
 6. Selección del primer coleccionista del listado:
