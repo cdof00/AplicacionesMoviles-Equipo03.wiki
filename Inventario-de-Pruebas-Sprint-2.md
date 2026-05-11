@@ -1,3 +1,11 @@
+## HU03
+- Se carga correctamente la pantalla de listado de artistas.
+- Al finalizar la carga se muestra al menos un artista en la lista.
+- Cada artista se muestra en una tarjeta seleccionable.
+- Al tocar un artista de la lista se navega correctamente al detalle del artista.
+- La lista de artistas permite interacción de scroll vertical.
+- Se muestra el contenido visual principal del módulo de artistas.
+
 ## HU04
 - Se navega al detalle del artista al tocarlo.
 - Se muestra la biografía del artista.
