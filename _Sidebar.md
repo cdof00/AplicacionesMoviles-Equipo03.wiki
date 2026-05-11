@@ -37,6 +37,7 @@
   </ul>
   <li>Sprint 2</li>
   <ul>
+<li>Estrategia de pruebas: <a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B868BE9D8-12CC-4C0F-B730-35FEA9813F41%7D&file=Estrategia%20de%20pruebas%20grupo%203.docx&action=default&mobileredirect=true">Estrategia de pruebas</a></li>
     <li>Inventario de pruebas sprint 2: <a href="./Inventario-de-Pruebas-Sprint-2">Inventario de pruebas sprint 2</a></li>
     <li>Resultado de pruebas sprint 2: <a href="./Resultado-Pruebas-sprint-2">Resultado de pruebas sprint 2</a></li>
     <li>Perfilamiento: <a href="./Perfilamiento">Perfilamiento</a></li>
