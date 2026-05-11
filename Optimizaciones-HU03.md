@@ -1,0 +1,6 @@
+- Se implementó `LazyColumn` para el renderizado eficiente del listado de artistas, evitando cargar todos los elementos simultáneamente en memoria.
+- Se utilizó `mapIndexed` para transformar eficientemente la respuesta del backend en elementos visuales del listado de artistas.
+- Se implementó manejo reactivo de estado mediante `StateFlow` y `collectAsState` para actualizar dinámicamente la interfaz sin recomposiciones innecesarias.
+- Se reutilizaron componentes Compose reutilizables como `ArtistListItemMolecule` y `ArtistsContentOrganism` para reducir duplicación y optimizar el renderizado.
+- Se implementó carga condicional de imágenes utilizando `AsyncImage`, mostrando avatar por defecto únicamente cuando el artista no cuenta con imagen.
+- Se utilizó `LazyColumn` con claves (`key = { it.artistId }`) para mejorar estabilidad y rendimiento del renderizado de listas.
