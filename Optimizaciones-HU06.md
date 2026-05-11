@@ -1,0 +1,5 @@
+- Carga lazy de imágenes con Coil (AsyncImage) en los artistas favoritos.
+- Fallback a gradiente cuando la URL de imagen está vacía o falla.
+- Verificación con item.has("favoritePerformers") antes de parsear el array para evitar excepciones.
+- Índice de gradiente con mapIndexed y % 5 para los artistas favoritos.
+- take(2).uppercase() para generar las iniciales del avatar del coleccionista de forma segura.
