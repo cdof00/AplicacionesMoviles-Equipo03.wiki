@@ -27,7 +27,7 @@
 </ul>
 <br>
 </li>
-  <li>Sprint 1</li>
+  <li><b>Sprint 1</b></li>
   <ul>
   <li>Inventario de pruebas: <a href="./InventarioPruebas">Inventario de pruebas</a></li>
   <li>Resultado de pruebas: <a href="./ResultadoPruebas">Resultado de pruebas</a></li>
@@ -35,7 +35,8 @@
   <li>Documento de arquitectura: <a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/Documents/Aplicaciones%20Moviles/Semana%204/Documento-de-Arquitectura-Grupo3.docx?d=wde641a59ed984a7bade9acf6baaef3a5&csf=1&web=1&e=wByfJx">Documento de arquitectura</a></li>
 <li>Retrospectiva Sprint 1: <a href="https://miro.com/app/board/uXjVHZvFtw0=/?share_link_id=487353200850">Retrospectiva Sprint 1</a></li>
   </ul>
-  <li>Sprint 2</li>
+<br>
+  <li><b>Sprint 2</b></li>
   <ul>
 <li>Estrategia de pruebas: <a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B868BE9D8-12CC-4C0F-B730-35FEA9813F41%7D&file=Estrategia%20de%20pruebas%20grupo%203.docx&action=default&mobileredirect=true">Estrategia de pruebas</a></li>
     <li>Inventario de pruebas sprint 2: <a href="./Inventario-de-Pruebas-Sprint-2">Inventario de pruebas sprint 2</a></li>
@@ -43,5 +44,10 @@
     <li>Perfilamiento: <a href="./Perfilamiento">Perfilamiento</a></li>
     <li>Micro Optimizaciones: <a href="./Optimizaciones">Micro Optimizaciones</a></li>
   </ul>
-  <li>Sprint 3</li>
+<br>
+  <li><b>Sprint 3</b></li>
+<ul>
+<li>
+Reporte de pruebas de reconocimiento - Vinilos: <a href="https://github.com/cdof00/AplicacionesMoviles-Equipo03/blob/main/docs/testing/reconocimiento_testing_report.md">Reporte de pruebas</a></li>
+</li>
 </ul>
