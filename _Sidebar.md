@@ -50,7 +50,6 @@
   <li>Estrategia de pruebas: <a href="https://uniandes-my.sharepoint.com/:w:/r/personal/cd_ortiz_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B868BE9D8-12CC-4C0F-B730-35FEA9813F41%7D&file=Estrategia%20de%20pruebas%20grupo%203.docx&action=default&mobileredirect=true">Estrategia de pruebas</a></li>
   <li>Inventario de pruebas sprint 3: <a href="./Inventario-de-Pruebas-Sprint-3">Inventario de pruebas sprint 3</a></li>
   <li>Resultado de pruebas sprint 3: <a href="./Resultado-Pruebas-Sprint-3">Resultado de pruebas sprint 3</a></li>
-  <li>Perfilamiento sprint 3: <a href="./Perfilamiento-Sprint-3">Perfilamiento sprint 3</a></li>
   <li>Micro Optimizaciones sprint 3: <a href="./Optimizaciones-Sprint-3">Micro Optimizaciones sprint 3</a></li>
   <li>Reporte de pruebas de reconocimiento - Vinilos: <a href="https://github.com/cdof00/AplicacionesMoviles-Equipo03/blob/main/docs/testing/reconocimiento_testing_report.md">Reporte de pruebas</a></li>
 </ul>
