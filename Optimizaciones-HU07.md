@@ -6,3 +6,4 @@
 - Se implementaron propiedades `semantics` y `contentDescription` para mejorar compatibilidad con tecnologías de accesibilidad.
 - Se reutilizaron componentes Compose reutilizables para disminuir duplicación y mejorar mantenibilidad del módulo.
 - Se implementaron validaciones tempranas antes de ejecutar llamadas de red para disminuir requests inválidos al backend.
+- Se usaron iteradores en lugar de ciclos cuando fue posible
