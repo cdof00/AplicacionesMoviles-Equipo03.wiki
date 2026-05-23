@@ -1,6 +1,4 @@
 - Se implementó `rememberSaveable` para preservar el estado del formulario durante recomposiciones y cambios de configuración.
-- Se evitó el envío múltiple de requests al backend mediante el uso del estado `_isCreatingTrack`.
-- Se optimizó la actualización de información separando las funciones `refreshTracks()` y `refreshAlbum()` para reducir lógica duplicada y minimizar llamadas innecesarias.
 - Se implementó sanitización de datos utilizando `trim()` antes de enviar información al backend.
 - Se utilizaron `StateFlow` y `collectAsState` para manejo reactivo del estado y reducción de recomposiciones innecesarias en Compose.
 - Se implementó `remember` para reutilizar callbacks Compose y evitar recreaciones innecesarias de lambdas durante recomposición.
